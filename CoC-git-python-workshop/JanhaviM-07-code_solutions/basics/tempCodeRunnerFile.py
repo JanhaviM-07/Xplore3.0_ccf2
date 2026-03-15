@@ -1,0 +1,1 @@
+print (round(num1 / num2,2)) # huh this shouldnt output 0, as a bonus can u also round to 2 decimal places?
