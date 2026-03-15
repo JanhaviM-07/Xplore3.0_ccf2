@@ -1,2 +1,0 @@
-Janhavi Mahajan
-FY IT
